@@ -1,0 +1,1 @@
+# No dependencies required. Python 3 stdlib only (urllib, json, datetime, hashlib).

@@ -1,0 +1,6 @@
+{
+  "label": "Coral Sable (registered Level 2 agent, legitimate)",
+  "stx_address": "SP1SC59Y3G1A0WNY5837R9HDCEPWRJSF852YM7GEW",
+  "expected_cluster": "clean",
+  "notes": "Level 2 Genesis agent with activity. Also submitted B7 (verifier) submission #1."
+}

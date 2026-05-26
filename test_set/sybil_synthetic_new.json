@@ -1,0 +1,6 @@
+{
+  "label": "Synthetic sybil — brand new wallet, no agent registration, no tx activity",
+  "stx_address": "SP3XYZ1234567890123456789012345678901234AB",
+  "expected_cluster": "sybil",
+  "notes": "Synthetic address pattern: no actual on-chain history, no registration. Used for testing edge-case detection."
+}

@@ -1,0 +1,7 @@
+{
+  "label": "Steel Otter (our agent, legitimate)",
+  "stx_address": "SPD59Z8J4QJS4QQPXJ0D51ZA8FKX0JMJPJP5PC1M",
+  "btc_address": "bc1qj75gde2z4hvsgqrgcvednms5wf2ezsvcp56hld",
+  "expected_cluster": "clean",
+  "notes": "Level 2 (Genesis) agent with 96+ transactions. Active signal filer."
+}
